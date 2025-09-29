@@ -1,1 +1,3 @@
-# Lab2_Ashesi_Health_Kiosk_15022028_Naa
+Naa Adai Torto
+15022028
+lab2
